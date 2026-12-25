@@ -1,0 +1,6 @@
+# Camera (vendor.camera.aux.packagelist is set in device/xiaomi/spes/properties/system.prop)
+persist.vendor.camera.privapp.list=org.codeaurora.snapcam,com.android.camera
+ro.com.google.lens.oem_camera_package=com.android.camera
+ro.hardware.camera=xiaomi
+ro.miui.build.region=global
+ro.miui.notch=1

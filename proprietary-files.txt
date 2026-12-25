@@ -1,0 +1,27 @@
+# All SPES MIUI blobs below are extracted from miui_SPESNGlobal_V14.0.6.0.TGKMIXM
+
+# libcamera - from SPES MIUI
+-system/lib64/libcamera_algoup_jni.xiaomi.so|9ad626da38dd0aada62019e9af5c1db161f78eea
+-system/lib64/libcamera_mianode_jni.xiaomi.so|caecc4f8ee3da405c266b5f566bd3be883b142d8
+system/lib64/libmicampostproc_client.so
+system/lib64/vendor.xiaomi.hardware.campostproc@1.0.so
+
+# LEICA - from itzdfplayer
+system/priv-app/MiuiCamera/MiuiCamera.apk;OVERRIDES=Aperture,Camera,Camera2,GoogleCameraGo;|e34a24135cdcc415bb51a6a770b644e833390428
+
+# photo - from CRdroid repository
+system/priv-app/MiuiExtraPhoto/MiuiExtraPhoto.apk
+system/priv-app/MiuiExtraPhoto/lib/arm64/libdoc_photo.so
+system/priv-app/MiuiExtraPhoto/lib/arm64/libdoc_photo_c++_shared.so
+system/priv-app/MiuiExtraPhoto/lib/arm64/libgallery_arcsoft_dualcam_refocus.so
+system/priv-app/MiuiExtraPhoto/lib/arm64/libgallery_arcsoft_portrait_lighting.so
+system/priv-app/MiuiExtraPhoto/lib/arm64/libgallery_arcsoft_portrait_lighting_c.so
+system/priv-app/MiuiExtraPhoto/lib/arm64/libgallery_mpbase.so
+system/priv-app/MiuiExtraPhoto/lib/arm64/libmibokeh_gallery.so
+system/priv-app/MiuiExtraPhoto/lib/arm64/libmisr.so
+system/priv-app/MiuiExtraPhoto/lib/arm64/libmotion_photo.so
+system/priv-app/MiuiExtraPhoto/lib/arm64/libmotion_photo_c++_shared.so
+system/priv-app/MiuiExtraPhoto/lib/arm64/libmotion_photo_mace.so
+system/priv-app/MiuiExtraPhoto/lib/arm64/librefocus.so
+system/priv-app/MiuiExtraPhoto/lib/arm64/librefocus_mibokeh.so
+system/priv-app/MiuiExtraPhoto/lib/arm64/libselection.so
